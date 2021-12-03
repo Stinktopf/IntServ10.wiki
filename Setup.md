@@ -2,7 +2,11 @@
 ## Setup Rancher
 ### Terraform Rancher on OpenStack
 
-### Starting your first Kubernetes Cluster
+### Creating a Node template
+
+### Creating a RKE template
+
+### Starting your first Kubernetes cluster
 
 ### Setup Longhorn as storage provider 
 
