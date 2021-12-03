@@ -31,7 +31,7 @@ terraform init
 terraform apply --auto-approve
 ```
 3. After 4 - 6 minutes, the setup should terminate with a admin authentication error, which indicates, that everything is working fine. 🤡
-4. If you want to undo everything you just done run: `terraform destroy --auto-approve`.
+4. If you want to undo everything you just done, run: `terraform destroy --auto-approve`.
 
 ### Access Rancher
 1. Open your openstack and search for the floating-ip of your rancher server.
