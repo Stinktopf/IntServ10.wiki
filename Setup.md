@@ -117,7 +117,7 @@ cloud_provider:
 5. Save.
 
 ### Start your first Kubernetes cluster
-1. Open `Cluster Management > Crate Button > OpenStack`
+1. Open `Cluster Management > Create Button > OpenStack`
 2. Give your cluster a name.
 3. Give your pod a name and for the sake of testing it, check `etcd`, `Control Plane` and `Worker`.
 4. Choose your node template.
