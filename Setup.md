@@ -127,5 +127,15 @@ cloud_provider:
 If your cluster ist stuck in SSH authentication, check if you inserted the correct DNS Server in the terraform files and if you provided the correct SSH username and private key to your cluster. If your cluster can not connect to the other clients check if the security group opens the [right](https://rancher.com/docs/rancher/v2.5/en/installation/requirements/ports/) ports.
 
 ## Setup Longhorn as storage provider 
+1. Open `Cluster > Projects/Namespaces`
+2. Create a new project called `Storage`
+3. Click on `Cluster Tools`
+4. Install Longhorn in the "Storage"-project
+5. Longhorn is now your standard storage provider and you can access the ui in the `Longhorn`-menu.
 
 ## Setup Prometheus and Grafana for monitoring
+1. Open `Cluster > Projects/Namespaces`
+2. Create a new project called `Monitoring`
+3. Click on `Cluster Tools`
+4. Install Monitoring in the "Monitoring"-project
+5. Monitoring is now enabled and you can access the ui in the `Monitoring`-menu.
