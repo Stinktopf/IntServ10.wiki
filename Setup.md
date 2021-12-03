@@ -16,7 +16,7 @@ git clone https://github.com/Stinktopf/IntServ10.git
 ```
 
 ### Configuration
-1. Change the directory to the openstack folder inside the repository `cd <your-folder>/opentack/`.
+1. Change the directory to the openstack folder inside the repository `cd <your-folder>/openstack/`.
 2. Open the file terraform.tfvars `vim terraform.tfvars` or `nano terraform.tfvars`.
 3. Fill in your information.
 4. Save and return to the CLI.
