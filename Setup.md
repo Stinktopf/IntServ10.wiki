@@ -23,8 +23,12 @@ Please run this installation process on any **Ubuntu 20.4 LTS** or above.
 
 ### Access Rancher
 1. Open your openstack and search for the floating-ip of your rancher server
-2. Open `https://<floating-ip-of-your-rancher-server>` in your browser
-3. <TBD>
+2. SSH into your rancher server instance, by using the key which you provided in the configuration step
+3. Run `sudo docker ps` and remember your container id
+4. Run `sudo docker logs <container-id> 2>&1 | grep "Bootstrap Password:"` and copy the password
+5. Open `https://<floating-ip-of-your-rancher-server>` in your browser
+6. Insert the password which you obtained with SSH
+7. Change the password for Rancher
 
 ### Creating a Node template
 
