@@ -73,7 +73,7 @@ ipVersion: <ip-version> # 4
 keypairName: <keypair-name-from-openstack> # "RancherKeypair"
 netname: <net-name> # "demo-demo" (use the net in which your rancher server operates)
 password: <tenant-password> # "NGcmaTHoRNrybhs9" (use the password of your openstack project)
-privateKeyFile: <ssh-private-key> # "-----BEGI...VATE KEY-----" (use the contents from the private key file from @keypairName)
+privateKeyFile: <ssh-private-key> # "-----BEGI...VATE KEY-----" (use the key file from @keypairName)
 region: <region-name> # "RegionOne"
 secGroups: <sec-groups-name> # demo-demo (use the security group of your rancher server)
 sshPort: <ssh-port> # 22
