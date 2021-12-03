@@ -2,7 +2,7 @@
 
 ## Setup Rancher
 ### Prerequisites
-Please run this installation process on any **Ubuntu 20.4 LTS** or above.
+Please run this installation process on **Ubuntu 20.4 LTS** or above.
 
 ### Preparation
 1. Install Curl:
