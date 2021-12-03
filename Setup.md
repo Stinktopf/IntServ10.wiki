@@ -2,7 +2,7 @@
 
 ## Setup Rancher
 ### Prerequisites
-Please run this installation Process on any **Ubuntu 20.4 LTS** or above.
+Please run this installation process on any **Ubuntu 20.4 LTS** or above.
 
 ### Terraform Rancher on OpenStack
 1. Install curl `sudo apt update & sudo apt -y install curl`
