@@ -126,6 +126,6 @@ cloud_provider:
 
 If your cluster ist stuck in SSH authentication, check if you inserted the correct DNS Server in the terraform files and if you provided the correct SSH username and private key to your cluster. If your cluster can not connect to the other clients check if the security group opens the [right](https://rancher.com/docs/rancher/v2.5/en/installation/requirements/ports/) ports.
 
-### Setup Longhorn as storage provider 
+## Setup Longhorn as storage provider 
 
-### Setup Prometheus and Grafana for monitoring
+## Setup Prometheus and Grafana for monitoring
