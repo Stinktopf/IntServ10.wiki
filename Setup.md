@@ -1,9 +1,9 @@
-#Setup JupyterHub on OpenStack
-##Setup Rancher
-###Terraform Rancher on OpenStack
+# Setup JupyterHub on OpenStack
+## Setup Rancher
+### Terraform Rancher on OpenStack
 
-###Starting your first Kubernetes Cluster
+### Starting your first Kubernetes Cluster
 
-##Setup Longhorn as storage provider 
+## Setup Longhorn as storage provider 
 
-##Setup Prometheus and Grafana for monitoring
+## Setup Prometheus and Grafana for monitoring
