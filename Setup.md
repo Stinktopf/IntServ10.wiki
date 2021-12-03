@@ -18,7 +18,7 @@ Please run this installation process on any **Ubuntu 20.4 LTS** or above.
 ### Terraform Rancher on OpenStack
 1. Run `terraform init`
 2. Run `terraform apply --auto-approve`
-3. After 4 to 6 minutes, the setup should terminate with a admin auth error, which indicates, that everything is working fine
+3. After 4 - 6 minutes, the setup should terminate with a admin auth error, which indicates, that everything is working fine
 4. If you want to destroy everything you just created run `terraform destroy --auto-approve`
 
 ### Creating a Node template
