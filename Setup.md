@@ -4,6 +4,6 @@
 
 ### Starting your first Kubernetes Cluster
 
-## Setup Longhorn as storage provider 
+### Setup Longhorn as storage provider 
 
-## Setup Prometheus and Grafana for monitoring
+### Setup Prometheus and Grafana for monitoring
