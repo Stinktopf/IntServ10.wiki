@@ -10,6 +10,10 @@ Please run this installation process on any **Ubuntu 20.4 LTS** or above.
 2. Clone [this](https://github.com/Stinktopf/IntServ10/) repository `git clone https://github.com/Stinktopf/IntServ10/` into a new folder
 
 ### Configurations
+1. Change the directory to the openstack folder inside the repository `cd <your-folder>/opentack/`
+2. Open the file terraform.tfvars `vim terraform.tfvars` or `nano terraform.tfvars`
+3. Fill in your information
+4. Save and return to the cli
 
 ### Terraform Rancher on OpenStack
 
