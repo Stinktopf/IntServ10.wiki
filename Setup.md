@@ -124,7 +124,7 @@ cloud_provider:
 5. Under `Cluster Options` check `Use an existing RKE Template and revision` and choose your RKE template.
 6. Create the Cluster.
 
-If your cluster ist stuck in SSH authentication, check if you inserted the correct DNS Server in the terraform files and if you provided the correct SSH username and private key to your cluster. If your cluster can not connect to the other clients check if the security group opens the [right](https://rancher.com/docs/rancher/v2.5/en/installation/requirements/ports/) ports.
+If your cluster is stuck in SSH authentication, check if you inserted the correct DNS Server in the terraform files and if you provided the correct SSH username and private key to your cluster. If your cluster can not connect to the other clients check if the security group opens the [right](https://rancher.com/docs/rancher/v2.5/en/installation/requirements/ports/) ports.
 
 ## Setup Longhorn as storage provider 
 1. Open `Cluster > Projects/Namespaces`
