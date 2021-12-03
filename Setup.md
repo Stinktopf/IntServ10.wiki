@@ -21,6 +21,11 @@ Please run this installation process on any **Ubuntu 20.4 LTS** or above.
 3. After 4 - 6 minutes, the setup should terminate with a admin auth error, which indicates, that everything is working fine
 4. If you want to destroy everything you just created run `terraform destroy --auto-approve`
 
+### Access Rancher
+1. Open your openstack and search for the floating-ip of your rancher server
+2. Open `https://<floating-ip-of-your-rancher-server>` in your browser
+3. <TBD>
+
 ### Creating a Node template
 
 ### Creating a RKE template
