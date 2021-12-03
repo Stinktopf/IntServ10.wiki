@@ -131,11 +131,11 @@ If your cluster is stuck in SSH authentication, check if you inserted the correc
 2. Create a new project called `Storage`
 3. Click on `Cluster Tools`
 4. Install Longhorn in the "Storage"-project
-5. Longhorn is now your standard storage provider and you can access the ui in the `Longhorn`-menu.
+5. Longhorn is now your standard storage provider and you can access the UI in the `Longhorn`-menu.
 
 ## Setup Prometheus and Grafana for monitoring
 1. Open `Cluster > Projects/Namespaces`
 2. Create a new project called `Monitoring`
 3. Click on `Cluster Tools`
 4. Install Monitoring in the "Monitoring"-project
-5. Monitoring is now enabled and you can access the ui in the `Monitoring`-menu.
+5. Monitoring is now enabled and you can access the UI in the `Monitoring`-menu.
