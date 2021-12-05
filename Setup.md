@@ -61,19 +61,19 @@ Activate the OpenStack Node Driver under `Cluster Management > Drivers > Node Dr
 3. If you want to setup the monitoring later on, create a template with a flavor which has at least 6 cores and 8Gi RAM in the next step.
 4. Fill in the following information, name the template and save:
 ```yaml
-Parameter: <Value> # "Example" (... implies a shortening, you have to write the full text)
+Parameter: <Value> # Example (... implies a shortening, you have to write the full text)
 
-authURL: <authentication-url-from-the-coulds.yaml-file> # "http://localhost:5000/v3"
-availabilityZone: <availability-zone> # "nova"
-domainName: <domain-name> # "Default"
-falvorName: <flavor-name> # "m1.large"
-floatingipPool: <floating-ip-pool> # "public1"
-imageId: <image-id> # "75e7bc17-...-fcf2cd114d60"
+authURL: <authentication-url-from-the-coulds.yaml-file> # http://localhost:5000/v3
+availabilityZone: <availability-zone> # nova
+domainName: <domain-name> # Default
+falvorName: <flavor-name> # m1.large
+floatingipPool: <floating-ip-pool> # public1
+imageId: <image-id> # 75e7bc17-...-fcf2cd114d60
 ipVersion: <ip-version> # 4
-keypairName: <keypair-name-from-openstack> # "RancherKeypair"
-netname: <net-name> # "demo-demo" (use the net in which your rancher server operates)
-password: <tenant-password> # "NGcmaTHoRNrybhs9" (use the password of your openstack project)
-privateKeyFile: <ssh-private-key> # "-----BEGI...VATE KEY-----" (use the key file from @keypairName)
+keypairName: <keypair-name-from-openstack> # RancherKeypair
+netname: <net-name> # demo-demo (use the net in which your rancher server operates)
+password: <tenant-password> # NGcmaTHoRNrybhs9 (use the password of your openstack project)
+privateKeyFile: <ssh-private-key> # -----BEGI...VATE KEY----- (use the key file from @keypairName)
 region: <region-name> # "RegionOne"
 secGroups: <sec-groups-name> # demo-demo (use the security group of your rancher server)
 sshPort: <ssh-port> # 22
@@ -98,18 +98,18 @@ cloud_provider:
         ignore-volume-az: true
         trust-device-path: false
       global:
-        auth-url: '<auth-url>' # "http://localhost:5000/v3"
-        domain-name: <domain-name> # "Default"
-        tenant-id: <project-id> # "524...b41"
-        username: <username> # "IntServ10"
-        password: <password> # "GimmeTheLeftTw1x"
+        auth-url: '<auth-url>' # http://localhost:5000/v3 (the '...' are necesarry)
+        domain-name: <domain-name> # Default
+        tenant-id: <project-id> # 524...b41
+        username: <username> # IntServ10
+        password: <password> # NGcmaTHoRNrybhs9
       load_balancer:
         create-monitor: false
-        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650" (external net)
+        floating-network-id: <floating-network-id> # c5ed0f0a-...-0c1944573650 (external net)
         lb-version: v2
         manage-security-groups: true
         monitor-max-retries: 0
-        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7" (use the id of the subnet of a network)
+        subnet-id: <subnet-id> # a53788a0-...-4929168afef7 (use the id of the subnet of a network)
         use-octavia: true # true if your openstack uses octavia load-balancers
       metadata:
         request-timeout: 0
