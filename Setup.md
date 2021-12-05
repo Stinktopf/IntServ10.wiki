@@ -108,7 +108,7 @@ cloud_provider:
         lb-version: v2
         manage-security-groups: true
         monitor-max-retries: 0
-        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7" (use the id the subnet of a network)
+        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7" (use the id of the subnet of a network)
         use-octavia: true # true if your openstack uses octavia load-balancers
       metadata:
         request-timeout: 0
