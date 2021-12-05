@@ -102,6 +102,7 @@ cloud_provider:
         domain-name: <domain-name> # "Default"
         tenant-id: <project-id> # "524...b41"
         username: <username> # "IntServ10"
+        password: <password> # "GimmeTheLeftTw1x"
       load_balancer:
         create-monitor: false
         floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650" (external net)
