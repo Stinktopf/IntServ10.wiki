@@ -98,7 +98,7 @@ cloud_provider:
         ignore-volume-az: true
         trust-device-path: false
       global:
-        auth-url: '<auth-url>' # http://localhost:5000/v3 (the '...' are necesarry)
+        auth-url: '<auth-url>' # http://localhost:5000/v3
         domain-name: <domain-name> # Default
         tenant-id: <project-id> # 524...b41
         username: <username> # IntServ10
