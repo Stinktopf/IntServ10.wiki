@@ -99,16 +99,16 @@ cloud_provider:
         trust-device-path: false
       global:
         auth-url: '<auth-url>' # "http://localhost:5000/v3"
-        domain-name: <domain-name> # "Default
+        domain-name: <domain-name> # "Default"
         tenant-id: <project-id> # "524...b41"
-        username: <username> # IntServ10
+        username: <username> # "IntServ10"
       load_balancer:
         create-monitor: false
-        floating-network-id:  # c5ed0f0a-...-0c1944573650
+        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650"
         lb-version: v2
         manage-security-groups: true
         monitor-max-retries: 0
-        subnet-id: <subnet-id> # a53788a0-...-4929168afef7
+        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7"
         use-octavia: true # true if your openstack uses octavia load-balancers
       metadata:
         request-timeout: 0
