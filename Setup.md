@@ -104,11 +104,11 @@ cloud_provider:
         username: <username> # "IntServ10"
       load_balancer:
         create-monitor: false
-        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650"
+        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650" (use the id of the network which connects to you to the internet)
         lb-version: v2
         manage-security-groups: true
         monitor-max-retries: 0
-        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7"
+        subnet-id: <subnet-id> # "a53788a0-...-4929168afef7" (use the id the subnet of a network)
         use-octavia: true # true if your openstack uses octavia load-balancers
       metadata:
         request-timeout: 0
