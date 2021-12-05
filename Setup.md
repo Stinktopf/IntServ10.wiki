@@ -88,7 +88,7 @@ volumeSize: 0
 ### Creating a RKE template
 1. Create a new RKE Template under `Cluster Management > RKE1 Configuration > RKE Templates > Add Template`.
 2. Name it.
-3. Click on `Edit as YAML` and insert the following under `rancher_kubernetes_engine_config` (only the auth url needs `'...'`):
+3. Click on `Edit as YAML` and insert the following under `rancher_kubernetes_engine_config` (only the auth-url needs `'...'`):
 ```yaml
 cloud_provider:
     name: openstack
