@@ -104,7 +104,7 @@ cloud_provider:
         username: <username> # "IntServ10"
       load_balancer:
         create-monitor: false
-        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650" (use the id of the network which connects to you to the internet)
+        floating-network-id: <floating-network-id> # "c5ed0f0a-...-0c1944573650" (external net)
         lb-version: v2
         manage-security-groups: true
         monitor-max-retries: 0
